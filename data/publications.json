@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Stress-path dependency and anisotropy in cemented iron ore tailings: insights from laboratory assessment",
+    "authors": [
+      "Gustavo Dias Miguel",
+      "Vinícius Batista Godoy",
+      "Lucas Festugato"
+    ],
+    "date": [
+      2026,
+      10,
+      25
+    ],
+    "year": 2026,
+    "journal": "Soils and Rocks",
+    "type": "Journal article",
+    "topic": "Tailings mechanics",
+    "doi": "10.28927/SR.2026.010326",
+    "description": "True triaxial tests trace how loading path and fabric anisotropy affect cemented iron ore tailings under compression, extension and plane strain."
+  },
+  {
+    "title": "Strength Anisotropy of Cemented Granular Materials in Low- and High-Stress True Triaxial Tests",
+    "authors": [
+      "Gustavo Dias Miguel",
+      "Eduardo Cirio",
+      "Vinícius Batista Godoy",
+      "Lucas Festugato"
+    ],
+    "date": [
+      2026,
+      10,
+      1
+    ],
+    "year": 2026,
+    "journal": "International Journal of Geomechanics",
+    "type": "Journal article",
+    "topic": "Tailings mechanics",
+    "doi": "10.1061/IJGNAI.GMENG-13332",
+    "description": "Low- and high-pressure true triaxial tests examine directional strength in cement-treated blends of iron ore tailings and sand."
+  },
+  {
+    "title": "Geo-environmental Behavior of Rare-Earth Tailings from a Sodium Chloride-Based Recovery Process: Insights from Laboratory Assessment",
+    "authors": [
+      "Gustavo Dias Miguel",
+      "Vinícius Batista Godoy",
+      "Eduardo Cirio",
+      "David Eduardo Lourenço",
+      "Fernando Schnaid"
+    ],
+    "date": [
+      2026,
+      8
+    ],
+    "year": 2026,
+    "journal": "Geotechnical and Geological Engineering",
+    "type": "Journal article",
+    "topic": "Environmental geotechnics",
+    "doi": "10.1007/s10706-026-03838-8",
+    "description": "Laboratory tests examine how compaction, particle size and wetting and drying influence hydraulic behaviour and erosion in saline rare-earth tailings."
+  },
+  {
+    "title": "Performance of small-scale offshore mudmat foundation under uplift and compression loading",
+    "authors": [
+      "Daniel De Andrade Faria",
+      "Vinicius Batista Godoy",
+      "Fernando Schnaid",
+      "Lucas Festugato",
+      "Gustavo Dias Miguel"
+    ],
+    "date": [
+      2026,
+      1
+    ],
+    "year": 2026,
+    "journal": "Marine Structures",
+    "type": "Journal article",
+    "topic": "Offshore foundations",
+    "doi": "10.1016/j.marstruc.2025.103927",
+    "description": "Small-scale tests examine how a subsea mudmat foundation responds to uplift and compression."
+  },
+  {
+    "title": "Environmental Assessment of Ammonium Sulfate Rare Earth Ore Mining Tailings",
+    "authors": [
+      "Gustavo Dias Miguel",
+      "Vinícius Batista Godoy",
+      "Ricardo Mazzutti de Castro",
+      "Maurício Grossi Neves",
+      "Fernando Schnaid"
+    ],
+    "date": [
+      2025,
+      11,
+      13
+    ],
+    "year": 2025,
+    "journal": "Mining, Metallurgy &amp; Exploration",
+    "type": "Journal article",
+    "topic": "Environmental geotechnics",
+    "doi": "10.1007/s42461-025-01389-9",
+    "description": "The study examines permeability, erodibility, turbidity and ecotoxicity in rare-earth tailings placed by dry stacking."
+  },
+  {
+    "title": "Influence of Curing under Stress on the Geomechanical Response of Cemented Iron Ore Mining Tailings Subjected to Distinct Effective Stress Paths",
+    "authors": [
+      "Andressa da Silva",
+      "Gustavo Dias Miguel",
+      "João Victor Linch Daronco",
+      "Pablo Oliveira dos Passos Coelho",
+      "Lucas Festugato"
+    ],
+    "date": [
+      2024,
+      8
+    ],
+    "year": 2024,
+    "journal": "International Journal of Geomechanics",
+    "type": "Journal article",
+    "topic": "Tailings mechanics",
+    "doi": "10.1061/IJGNAI.GMENG-9288",
+    "description": "Laboratory stress-path testing examines how curing under load affects the subsequent mechanical response of cemented iron ore tailings."
+  },
+  {
+    "title": "Automated true triaxial apparatus development for soil mechanics investigation",
+    "authors": [
+      "Dionatas Hoffmann Andreghetto",
+      "Lucas Festugato",
+      "Gustavo Dias Miguel",
+      "Andressa da Silva"
+    ],
+    "date": [
+      2022,
+      4,
+      19
+    ],
+    "year": 2022,
+    "journal": "Soils and Rocks",
+    "type": "Journal article",
+    "topic": "Laboratory instrumentation",
+    "doi": "10.28927/SR.2022.077321",
+    "description": "The team developed a cubical test cell with automated stress control and data acquisition, then validated the apparatus in laboratory tests."
+  }
+]

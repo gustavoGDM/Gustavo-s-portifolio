@@ -1,0 +1,212 @@
+[
+  {
+    "id": "dam",
+    "title": "Dam reinforcement feasibility",
+    "category": "Mining Geotechnics and Dam Engineering",
+    "period": "2026",
+    "location": "Southeastern Brazil",
+    "role": "Technical assessment and reporting",
+    "tags": [
+      "Dam engineering",
+      "Slope stability"
+    ],
+    "scope": "Compared reinforcement berms, ground improvement and anchors for a saddle dam. Used Rocscience Slide2 and Morgenstern–Price limit equilibrium analyses to assess how foundation parameters and uncertainty affected the comparison.",
+    "featured": true
+  },
+  {
+    "id": "basis",
+    "title": "Filtered tailings facility — design basis review",
+    "category": "Mining Geotechnics and Dam Engineering",
+    "period": "2026",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical design reviewer",
+    "tags": [
+      "Tailings",
+      "Design review"
+    ],
+    "scope": "Reviewed the representativeness of tailings parameters, drained and undrained strength assumptions, filtration and compaction evidence, and internal drainage and seepage criteria. Documented where further verification was needed.",
+    "featured": false
+  },
+  {
+    "id": "pit",
+    "title": "Open-pit slope stability",
+    "category": "Mining Geotechnics and Dam Engineering",
+    "period": "2025–2026",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical consultant, stability assessment",
+    "tags": [
+      "Slope stability",
+      "Mining"
+    ],
+    "scope": "Interpreted data for final and progressive pit geometries. The team used Slide2 limit equilibrium analyses and SHANSEP-based strength inputs to investigate groundwater sensitivity, saturation and stability at successive mining stages.",
+    "featured": true
+  },
+  {
+    "id": "stack",
+    "title": "Filtered tailings stack — drainage and erosion protection",
+    "category": "Mining Geotechnics and Dam Engineering",
+    "period": "2024",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical and civil design consultant",
+    "tags": [
+      "Tailings",
+      "Water management"
+    ],
+    "scope": "Contributed to design documentation for stack surface drainage and erosion protection. Assessed constructability and rehabilitation interfaces and represented the consultancy in technical discussions.",
+    "featured": false
+  },
+  {
+    "id": "raise",
+    "title": "Independent cross-check of a staged dam raise",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2022–2023",
+    "location": "Brazil",
+    "role": "Geotechnical technical reviewer",
+    "tags": [
+      "Dam engineering",
+      "Design review"
+    ],
+    "scope": "Reviewed modelling documentation across construction stages and comparisons between calculated displacements and instrumentation readings. The assessment combined PLAXIS 2D, Mohr–Coulomb and Hardening Soil models with Slide2 stability cross-checks.",
+    "featured": false
+  },
+  {
+    "id": "hydro",
+    "title": "Hydropower dam investigations",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2024–2025",
+    "location": "Southern Brazil",
+    "role": "Field assessment consultant",
+    "tags": [
+      "Site investigation",
+      "Dam engineering"
+    ],
+    "scope": "Followed drilling and piezometer installation during site visits. Documented ground conditions and recommended combining borehole and geophysical information to refine the ground model.",
+    "featured": true
+  },
+  {
+    "id": "waste",
+    "title": "In-pit waste rock placement",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2024",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical consultant",
+    "tags": [
+      "Mining",
+      "Earthworks"
+    ],
+    "scope": "Contributed to construction instructions for placement geometry, drainage and compaction. The instructions linked inspection and field-density testing to operational placement practices.",
+    "featured": false
+  },
+  {
+    "id": "embankment",
+    "title": "Experimental embankment and site investigations",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2023–2025",
+    "location": "Southern Brazil",
+    "role": "Geotechnical consultant",
+    "tags": [
+      "Site investigation",
+      "Earthworks"
+    ],
+    "scope": "Advised on specifications for an experimental embankment and supplementary investigations, covering placement, compaction, quality control and the interface between earthworks and drainage.",
+    "featured": false
+  },
+  {
+    "id": "freeze",
+    "title": "Ground freezing for sand sampling",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2023",
+    "location": "Brazil",
+    "role": "Technical reviewer",
+    "tags": [
+      "Site investigation",
+      "Design review"
+    ],
+    "scope": "Reviewed the proposed freezing temperature for recovering loose granular soil samples. The assessment considered feasibility, preservation and laboratory handling for liquefaction assessment.",
+    "featured": false
+  },
+  {
+    "id": "governance",
+    "title": "Tailings facility — engineering governance and advisory",
+    "category": "Dam Safety, Geotechnical Assessment and Site Investigations",
+    "period": "2025",
+    "location": "Brazil",
+    "role": "Technical advisory contributor",
+    "tags": [
+      "Tailings",
+      "Governance"
+    ],
+    "scope": "Contributed to advisory documentation on continuity of engineering oversight and technical supervision as facility operating conditions changed.",
+    "featured": false
+  },
+  {
+    "id": "drainage",
+    "title": "Mine drainage master plan",
+    "category": "Mine, Civil and Industrial Infrastructure",
+    "period": "2024–2026",
+    "location": "Central-West Brazil",
+    "role": "Technical coordinator and reviewer",
+    "tags": [
+      "Mining",
+      "Water management"
+    ],
+    "scope": "Contributed to mine-wide runoff, erosion and sediment management. Coordinated and reviewed detailed drainage design documentation in 2026, including channels, culverts and sediment retention across mining stages.",
+    "featured": true
+  },
+  {
+    "id": "sump",
+    "title": "Permanent sediment retention structures",
+    "category": "Mine, Civil and Industrial Infrastructure",
+    "period": "2026",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical peer review team member",
+    "tags": [
+      "Design review",
+      "Water management"
+    ],
+    "scope": "Participated in a team review of investigation coverage, supporting design parameters and outstanding verification needs for permanent sumps.",
+    "featured": false
+  },
+  {
+    "id": "fuel",
+    "title": "Fuel station platform stability",
+    "category": "Mine, Civil and Industrial Infrastructure",
+    "period": "2026",
+    "location": "Central-West Brazil",
+    "role": "Geotechnical consultant",
+    "tags": [
+      "Slope stability",
+      "Infrastructure"
+    ],
+    "scope": "Contributed to assessments of local and global platform stability considering investigations, geometry, groundwater and operational loading.",
+    "featured": false
+  },
+  {
+    "id": "pavement",
+    "title": "Soil-cement pavement reassessment",
+    "category": "Mine, Civil and Industrial Infrastructure",
+    "period": "2025",
+    "location": "Central-West Brazil",
+    "role": "Engineering consultant",
+    "tags": [
+      "Earthworks",
+      "Infrastructure"
+    ],
+    "scope": "Reassessed pavement requirements for revised traffic conditions. The work covered equivalent axle loads, California bearing ratio, unconfined compressive strength and construction quality control.",
+    "featured": false
+  },
+  {
+    "id": "flood",
+    "title": "Urban flood protection",
+    "category": "Mine, Civil and Industrial Infrastructure",
+    "period": "2025",
+    "location": "Southern Brazil",
+    "role": "Field assessment team member",
+    "tags": [
+      "Water management",
+      "Infrastructure"
+    ],
+    "scope": "Participated in reconnaissance of floodwater entry routes, drainage pathways and railway interfaces. Findings informed conceptual protection options and recommendations for hydraulic and hydrologic investigations.",
+    "featured": true
+  }
+]

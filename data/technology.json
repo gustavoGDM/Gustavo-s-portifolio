@@ -1,0 +1,38 @@
+[
+  {
+    "name": "GeoGuide",
+    "subtitle": "Geotechnical data management & engineering analytics",
+    "application": "Investigation and laboratory data",
+    "description": "I develop workflows for integrating, validating and visualizing SPT, CPTu, triaxial and field quality control records. GeoGuide 2.0 is under development, with a focus on data standardization, scientific traceability and analytics.",
+    "tags": [
+      "SPT & CPTu",
+      "Laboratory records",
+      "Automation"
+    ],
+    "url": null
+  },
+  {
+    "name": "Tailings-AI",
+    "subtitle": "Tailings governance & technical assurance",
+    "application": "Evidence review",
+    "description": "I am developing an AI-assisted tool for organizing technical evidence, tracing findings and identifying gaps against the Global Industry Standard on Tailings Management (GISTM). Engineering judgement and independent review remain with the professionals responsible.",
+    "tags": [
+      "GISTM",
+      "Evidence traceability",
+      "Gap analysis"
+    ],
+    "url": null
+  },
+  {
+    "name": "Detect & Solve",
+    "subtitle": "Engineering inspection & occurrence management",
+    "application": "Field coordination",
+    "description": "I am developing a platform for recording inspections and technical occurrences, assigning follow-up and tracking corrective actions across engineering teams.",
+    "tags": [
+      "Inspections",
+      "Issue tracking",
+      "Corrective actions"
+    ],
+    "url": null
+  }
+]
