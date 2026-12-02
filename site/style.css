@@ -47,3 +47,6 @@ nav a { padding-block: .55rem; }
   nav a { font-size: .94rem; }
   .filters label { flex-basis: 100%; }
 }
+@media (max-width: 520px) {
+  nav { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: .5rem; }
+}

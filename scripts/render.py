@@ -16,7 +16,7 @@ def tags(values):
 
 def options(label, values, field):
     choices = ''.join(f'<option>{escape(str(v))}</option>' for v in values)
-    return f'<label>{label}<select data-field="{field}"><option value="">All</option>{choices}</select></label>'
+    return f'<label>{label}<select aria-label="{label}" data-field="{field}"><option value="">All</option>{choices}</select></label>'
 
 
 def controls(fields):
