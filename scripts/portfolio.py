@@ -2,6 +2,7 @@
 import argparse
 import functools
 import shutil
+from render import render
 from html.parser import HTMLParser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -11,7 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "/Gustavo-s-portifolio/"
 ADDRESS = "https://gustavogdm.github.io" + BASE
 OUTPUT = ROOT / "dist" / BASE.strip("/")
-FILES = ("index.html", "style.css", "assets/relief.webp", "assets/project-experience.pdf")
+FILES = ("index.html", "style.css", "assets/relief.webp", "assets/project-experience.pdf",
+         "assets/share.png", "assets/icon.png", "filter.js")
 
 
 class Page(HTMLParser):
@@ -58,7 +60,11 @@ def build():
     for name in FILES:
         target = OUTPUT / name
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(ROOT / "site" / name, target)
+        source = ROOT / "site" / name
+        if name == "index.html":
+            target.write_text(render(source.read_text(encoding="utf-8")), encoding="utf-8")
+        else:
+            shutil.copyfile(source, target)
     validate()
     print(f"Verified {len(FILES)} production files in {OUTPUT}", flush=True)
 
